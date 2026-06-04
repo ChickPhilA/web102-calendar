@@ -5,8 +5,8 @@ const App = () => {
 
   return (
     <div className="App">
-      <h1> Calendar </h1>
-      <h2> This is a simple timetable app built with React. </h2>
+      <h1> Phil's Calendar </h1>
+      <h2> My schedule for this current week. </h2>
       <Calendar/>
     </div>
   )
