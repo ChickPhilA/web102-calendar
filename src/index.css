@@ -1,0 +1,53 @@
+/* CSS custom rules will be applied here */
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh; 
+}
+
+th {
+  width: 120px;
+  padding-top:25px;
+  padding-bottom:30px;
+}
+
+td {
+  padding: 5px;
+}
+
+.time {
+  height: 40px;
+}
+
+.Event {
+    border-radius: 4px;
+    font-weight: bold;
+}
+
+.Event.green {
+    background-color: #c8f7c5;
+    color: #1e7e1e;
+}
+
+.Event.blue {
+    background-color: #c5d9f7;
+    color: #1a4fa3;
+}
+
+.Event.red {
+    background-color: #f7c5c5;
+    color: #a31a1a;
+}
+
+.Event.yellow {
+    background-color: #f7f0c5;
+    color: #8a7000;
+}
+
+.Event.purple {
+    background-color: #e5c5f7;
+    color: #6a1a9a;
+}
